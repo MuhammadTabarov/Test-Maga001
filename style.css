@@ -1,0 +1,51 @@
+.menu-btn {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+#navLinks.show {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  #navLinks {
+    display: none;
+  }
+  .menu-btn {
+    display: block;
+    margin-bottom: 10px;
+  }
+}
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+p {
+  font-weight: bold;
+}
+@media print {
+  nav,
+  button {
+    display: none;
+  }
+
+  body {
+    background: white;
+  }
+
+  .container {
+    box-shadow: none;
+    max-width: 100%;
+  }
+}
+input[type="text"] {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+#result p {
+  font-size: 16px;
+}
